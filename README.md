@@ -1,95 +1,81 @@
-📈 Nifty & BankNifty Predictor
+# 📊 Nifty 50 & BankNifty Stock Predictor  
 
-A machine learning-based project to analyze and predict Nifty 50 and BankNifty index movements.
-The project combines historical stock market data with predictive modeling techniques to assist traders, analysts, and researchers in making informed decisions.
+A machine learning-based predictive system to analyze and forecast the movement of *Nifty 50* and *BankNifty* indices.  
+The project focuses on *trend prediction (Up/Down)* and *30-day forecasting*, with an interactive dashboard for visualization.  
 
-🔹 Features
+This work was developed as part of an internship under *PARWORKS Innovations LLP, showcasing the practical application of **AI in Financial Technology (FinTech)*.  
 
-Fetches and processes historical Nifty & BankNifty data
+---
 
-Data cleaning, feature engineering, and visualization
+## ✨ Key Highlights  
 
-Machine learning models for trend/price prediction
+- 📈 *Trend Prediction* → Forecasts Up/Down movements for Nifty 50 and BankNifty.  
+- 📊 *30-Day Forecasting* → Uses ML models to project future index movements.  
+- 🖥 *Interactive Dashboard* → Streamlit app with graphs & predictions.  
+- ⚙ *Modular Code* → Clean separation of preprocessing, modeling, and visualization.  
+- 🔄 *Extendable* → Can be adapted to other stock indices or financial datasets.  
 
-Backtesting and evaluation metrics
+---
 
-Easy-to-extend modular structure
+## 🛠 Tech Stack  
 
-🔹 Tech Stack
+- *Python 3.10+*  
+- *Pandas, NumPy* → Data preprocessing  
+- *Scikit-learn* → Machine Learning (Random Forest, Logistic Regression)  
+- *Matplotlib, Seaborn* → Data visualization  
+- *Streamlit* → Web app deployment  
 
-Python (NumPy, Pandas, Matplotlib, Seaborn)
+---
 
-Scikit-learn / ML algorithms
+## 📂 Project Structure  
 
-Jupyter Notebook / VS Code for development
-
-Git & GitHub for version control
-
-🔹 Project Structure
 nifty_banknifty_predictor/
-│── data/                 # Raw and processed datasets
-│── notebooks/            # Jupyter notebooks for exploration
-│── src/                  # Source code for data processing & models
-│── models/               # Saved trained models
-│── results/              # Charts, predictions, backtesting results
-│── README.md             # Project documentation
-│── requirements.txt      # Python dependencies
+│── deploy/
+│ └── app_streamlit.py # Streamlit dashboard
+│
+│── src/
+│ ├── preprocessing.py # Data preprocessing functions
+│ ├── model.py # Machine learning models
+│ ├── visualization.py # Graphs & plots
+│ └── data_handler.py # Data loading & cleaning
+│
+│── README.md # Project overview
+│── requirements.txt # Dependencies
 
-🔹 Setup & Installation
+yaml
+Copy code
 
-Clone the repository:
+---
 
-git clone https://github.com/yourusername/nifty_banknifty_predictor.git
-cd nifty_banknifty_predictor
+## 🚀 How to Run  
 
+1. *Clone or Extract Project*  
+   - If using GitHub:  
+     bash
+     git clone https://github.com/shivasingh244/nifty_banknifty_predictor.git
+     cd nifty_banknifty_predictor
+     
+   - If using ZIP:  
+     - Extract the ZIP file.  
+     - Open the project folder in VS Code or terminal.  
 
-Create and activate a virtual environment (optional but recommended):
+2. *Install Dependencies*  
+   ```bash
+   pip install -r requirements.txt
+Run the Application
 
-python -m venv venv
-# On Windows
-venv\Scripts\activate
-# On Mac/Linux
-source venv/bin/activate
+bash
+Copy code
+streamlit run deploy/app_streamlit.py
+Open in browser → http://localhost:8501
 
+🎯 Purpose & Outcomes
+✔ Provides insights into market behavior with ML-driven predictions.
+✔ Offers a visual, user-friendly tool for analyzing financial trends.
+✔ Demonstrates end-to-end ML pipeline:
 
-Install dependencies:
+Data preprocessing
 
-pip install -r requirements.txt
+Model training & evaluation
 
-🔹 Usage
-
-Run the training or prediction script:
-
-python src/train_model.py
-python src/predict.py
-
-
-Or explore the Jupyter notebooks:
-
-jupyter notebook
-
-🔹 Roadmap
-
- Improve feature engineering with technical indicators
-
- Try deep learning (LSTM/GRU) for sequence modeling
-
- Deploy as a web app (Streamlit/FastAPI)
-
- Add live data integration for real-time predictions
-
-🔹 Contributing
-
-Contributions are welcome!
-
-Fork the repo
-
-Create a new branch (feature-xyz)
-
-Commit and push your changes
-
-Open a Pull Request 🚀
-
-🔹 License
-
-This project is licensed under the MIT License – you’re free to use, modify, and distribute with attribution.
+Visualization
